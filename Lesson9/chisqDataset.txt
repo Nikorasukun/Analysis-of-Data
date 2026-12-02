@@ -1,0 +1,301 @@
+Education	Product
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	A
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	B
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+High school	C
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	A
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	B
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Bachelor	C
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	A
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	B
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
+Master+	C
