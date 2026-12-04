@@ -113,15 +113,45 @@ data.1 <- data.frame(matrix(rnorm(1000000), ncol = 100))
 
 mat1 = matrix(1:20, 4, 5)
 
-apply(mat1, 1, sum) # margin = 1, row wise, = 2, colwise
+apply(mat1, 1, sum) # margin = 1, row wise, = 2, col wise
 apply(mat1, 2, sum)
 apply(mat1, 1, sd)
 apply(mat1, 1, median)
+
+apply(mat1, 1, median, simplify = F)
+apply(mat1, 1, median, simplify = T)
 
 func1 = function(x) {
   return(c(mean(x), var(x)))
 }
 abc1 = apply(data.1, 2, func1)
+
+# lapply tutorial
+names = c("maRCo", "lAura", "jOHn", "KAte")
+ex1 = lapply(names, toupper) # toupper/tolower for creating a list with upper/lower case letters
+
+first = list(1,2,5,6,7)
+ex2 = lapply(first, function(x)x^2)
+
+# sapply tutorial
+ex3 = sapply(names, toupper) # vector of strings
+ex4 = sapply(first, function(x)x^2) # same as before
+# basically is the same as lapply but for lists and vectors and also simplifies the objects
+
+# tapply
+require(ggplot2) # to plot
+
+tapply(diamonds$price, diamonds$color, mean) # mean of price grouped by color
+                                             # very much similar to sql functions
+
+aggregate(diamonds$price, list(diamonds$color), mean) # aggregate wants list as index
+
+# tapply returns a vector, aggregate returns a dataframe
+
+aggregate(diamonds$price, list(diamonds$color, diamonds$cut), mean) # now the groups are made
+                                                                    # based on 2 indexes simultaneously
+
+summary(diamonds$carat)
 
 
 
@@ -137,16 +167,25 @@ abc1 = apply(data.1, 2, func1)
 # sum_{n=0,1,...} (x^n)/n!
 # up to a pre-specified tolerance
 # check if it converges to exp(x)
-expSer = function(tol, x) {
-  nrep = 100
+expSer = function(x, tol=1e-5, nrep=1000000) {
   approx = 0
-  for (i in 0:nrep) {
+  for (i in 0:nrep)
     approx = approx + x^i/factorial(i)
-  }
-  # print(c(approx, exp(x)))
-  return(abs(approx-exp(x))<tol)
+  return(c(abs(approx-exp(x))<tol, approx))
 }
-expSer(tol=0.01, x=17)
+expSer(64)
+
+expSerLog = function(x, tol=1e-5, nrep=1000000) {
+  approx = 0
+  for (i in 0:nrep)
+    approx = approx + exp(i*log(x) - lfactorial(i))
+  return(c(abs(approx-exp(x))<tol, approx))
+}
+expSerLog(64)
+exp(64) - expSerLog(64)[2]
+
+
+
 
 # Exercise 7
 # Write a function to compute (hint: by simulation using N points), the portion of the area
@@ -161,7 +200,7 @@ distance = function(x1,y1,x2,y2) {
   return(sqrt((x1-x2)^2+(y1-y2)^2))
 }
 
-rectSim = function(x.min, x.max, y.min, y.max, r, x1, y1, x2, y2, nrep=1000) {
+rectSim = function(x.min, x.max, y.min, y.max, r, x1, y1, x2, y2, nrep=1000, colors=c(1,2), bCex=0.5) {
   
   # random point generator
   pointsx = runif(nrep, x.min, x.max)
@@ -190,10 +229,10 @@ rectSim = function(x.min, x.max, y.min, y.max, r, x1, y1, x2, y2, nrep=1000) {
   for(i in 1:nrep) {
     
     if(distance(x1=x1, x2=pointsx[i], y1=y1, y2=pointsy[i])<r || distance(x1=x2, x2=pointsx[i], y1=y2, y2=pointsy[i])<r) {
-      points(pointsx[i], pointsy[i], col = "goldenrod", pch=16, cex=0.5)
+      points(pointsx[i], pointsy[i], col = colors[1], pch=16, cex=bCex)
     }
     else{
-      points(pointsx[i], pointsy[i], col = "darkorchid4", pch=16, cex=0.5)
+      points(pointsx[i], pointsy[i], col = colors[2], pch=16, cex=bCex)
       count=count+1
     }
     
@@ -203,6 +242,40 @@ rectSim = function(x.min, x.max, y.min, y.max, r, x1, y1, x2, y2, nrep=1000) {
 
 rectSim(x.min=0,x.max=10,y.min=0,y.max=10,r=4,x1=2,y1=5,x2=8,y2=5, nrep=10000)
 rectSim(x.min=0,x.max=3,y.min=0,y.max=2,r=1,x1=0,y1=0,x2=3,y2=2, nrep=10000)
+rectSim(x.min=0,x.max=10,y.min=0,y.max=10,r=4,x1=3,y1=3,x2=7,y2=7, nrep=100000, bCex=1, colors = c(2,3))
+
+
+# generate several samples from a normal distribution, store the max of each sample, make a hist and
+# summaries using a while() loop
+
+distmax = function(r, n, mu, sigma) {
+  maxvec = rep(NA, r)
+  i = 1
+  
+  while(i<=r) {
+    samp = rnorm(n, mean=mu, sd= sigma)
+    maxvec[i] = max(samp)
+    i = i+1
+  }
+  
+  windows()
+  hist(maxvec, xlab="Maxima", main="")
+  
+  print(summary(maxvec))
+  
+  return(invisible(maxvec))
+}
+
+distmax(400, 100, 30, 10)
+
+maxvec1 = replicate(400, {max(rnorm(100, 30, 10))})
+
+
+
+
+
+
+
 
 
 
